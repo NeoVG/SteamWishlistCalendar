@@ -1,4 +1,5 @@
 SOMA		2015-09-22
+Judas		2027-12-31
 Overload		2018-05-31
 Shadows of Doubt		2024-09-26
 Farthest Frontier		2025-10-23
@@ -30,7 +31,7 @@ METAL GEAR SOLID Δ: SNAKE EATER		2025-08-28
 Diablo II: Resurrected – Infernal Edition		2026-02-11
 METRO 2039		2027-02-04
 Citadelum		2024-10-17
-Path of Exile 2		2024-12-06
+Path of Exile 2		2026-12-11
 Fable		2027-02-23
 The Sinking City 2		2026-08-18
 Citystate Metropolis		2026-12-10
@@ -46,4 +47,5 @@ The Expanse: Osiris Reborn		2027-06-30
 The Blood of Dawnwalker		2026-09-02
 1666: Amsterdam		2026-08-25
 Squadron 42		2027-06-30
+Crossfire		2027-12-31
 Resident Evil Veronica		2027-12-31
